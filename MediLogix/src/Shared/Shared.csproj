@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <AssemblyName>MediLogix.src.Shared</AssemblyName>
+        <RootNamespace>MediLogix.src.Shared</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- MediatR for CQRS pattern -->
+        <PackageReference Include="MediatR" Version="12.4.1" />
+
+        <!-- FluentValidation for validation behavior -->
+        <PackageReference Include="FluentValidation" Version="11.11.0" />
+        <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.11.0" />
+
+        <!-- RabbitMQ for event bus -->
+        <PackageReference Include="RabbitMQ.Client" Version="6.8.1" />
+
+        <!-- Newtonsoft.Json for event serialization -->
+        <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+
+        <!-- Microsoft Extensions for DI and Logging -->
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.1" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.1" />
+    </ItemGroup>
+
+</Project>
